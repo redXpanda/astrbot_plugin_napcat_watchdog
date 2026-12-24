@@ -1,0 +1,10 @@
+name: astrbot_plugin_napcat_watchdog
+display_name: NapCat 掉线提醒
+desc: 通过 OneBot 检测 NapCat 在线状态，用 AstrBot 的 Discord 机器人发送掉线、持续离线和恢复提醒。
+version: v1.0.0
+author: redXpanda
+repo: https://github.com/redXpanda/astrbot_plugin_napcat_watchdog
+support_platforms:
+  - aiocqhttp
+  - discord
+astrbot_version: ">=4.30.5"

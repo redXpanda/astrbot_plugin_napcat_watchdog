@@ -1,0 +1,73 @@
+{
+  "onebot_id": {
+    "type": "string",
+    "description": "OneBot v11 平台实例 ID",
+    "hint": "必填。请复制 AstrBot 机器人列表中连接 NapCat 的实例 ID。",
+    "default": ""
+  },
+  "qq_id": {
+    "type": "string",
+    "description": "QQ 机器人账号",
+    "hint": "同一个 OneBot 实例连接多个账号时必填，单账号可留空。",
+    "default": ""
+  },
+  "discord_id": {
+    "type": "string",
+    "description": "Discord 平台实例 ID",
+    "hint": "填写 AstrBot 机器人列表中的 Discord 实例 ID。",
+    "default": "discord"
+  },
+  "target_type": {
+    "type": "string",
+    "description": "Discord 通知方式",
+    "options": [
+      "user",
+      "channel"
+    ],
+    "hint": "user 为用户私聊，channel 为发送到频道。",
+    "default": "user"
+  },
+  "target_id": {
+    "type": "string",
+    "description": "Discord 用户或频道 ID",
+    "hint": "必填。开启 Discord 开发者模式，复制对应的数字 ID。",
+    "default": ""
+  },
+  "interval_seconds": {
+    "type": "int",
+    "description": "检查间隔（秒）",
+    "default": 60
+  },
+  "failure_threshold": {
+    "type": "int",
+    "description": "连续失败多少次后通知",
+    "default": 3
+  },
+  "startup_grace_seconds": {
+    "type": "int",
+    "description": "插件启动或重载后的等待时间（秒）",
+    "default": 120
+  },
+  "reminder_hours": {
+    "type": "int",
+    "description": "持续掉线提醒间隔（小时，0 关闭重复提醒）",
+    "default": 6
+  },
+  "notify_recovery": {
+    "type": "bool",
+    "description": "恢复上线时通知",
+    "default": true
+  },
+  "silence_minutes": {
+    "type": "int",
+    "description": "长时间没有 QQ 入站消息时提醒（分钟，0 关闭）",
+    "hint": "仅在 OneBot 在线时生效。群聊安静、消息被过滤也可能触发。",
+    "default": 0
+  },
+  "panel_url": {
+    "type": "string",
+    "description": "附在掉线提醒中的 NapCat 管理面板地址（可选）",
+    "hint": "收件人可见，请使用不含令牌的地址。",
+    "default": ""
+  }
+}
